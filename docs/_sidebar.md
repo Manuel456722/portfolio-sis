@@ -1,12 +1,7 @@
-- UT2 - Sistemas operativos. Instalación
-  - [Presentación de la unidad](ut2/README.md)
-  - [2.1 Elementos funcionales y arranque](ut2/arranque.md)
-  - [2.2 Funciones y arquitectura del SO](ut2/arquitectura.md)
-  - [2.3 Comparativa y licencias](ut2/comparativa.md)
-  - [2.4 Virtualización](ut2/virtualizacion.md)
-  - [2.5 Planificación e instalación](ut2/planificacion.md)
-  - [2.6 Actualización y recuperación](ut2/actualizacion.md)
-  - [Práctica: instalación de Lubuntu](ut2/instalacion-lubuntu.md)
+- UT2 - A241 Instalación de sistemas operativos
+  - [Presentación de la actividad](ut2/README.md)
+  - [Tarea 1: instalar y actualizar GNU/Linux](ut2/tarea1-linux.md)
+  - [Tarea 4: instalación de aplicaciones](ut2/tarea4-apps.md)
 
 - UT7 - Elaboración de documentación técnica
   - [Presentación de la unidad](ut7/README.md)
