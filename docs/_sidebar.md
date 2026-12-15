@@ -1,3 +1,13 @@
+- UT2 - Sistemas operativos. Instalación
+  - [Presentación de la unidad](ut2/README.md)
+  - [2.1 Elementos funcionales y arranque](ut2/arranque.md)
+  - [2.2 Funciones y arquitectura del SO](ut2/arquitectura.md)
+  - [2.3 Comparativa y licencias](ut2/comparativa.md)
+  - [2.4 Virtualización](ut2/virtualizacion.md)
+  - [2.5 Planificación e instalación](ut2/planificacion.md)
+  - [2.6 Actualización y recuperación](ut2/actualizacion.md)
+  - [Práctica: instalación de Lubuntu](ut2/instalacion-lubuntu.md)
+
 - UT7 - Elaboración de documentación técnica
   - [Presentación de la unidad](ut7/README.md)
   - [7.1 Licencias de software](ut7/licencias.md)
