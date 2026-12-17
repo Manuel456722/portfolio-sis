@@ -1,7 +1,10 @@
 - UT2 - A241 Instalación de sistemas operativos
   - [Presentación de la actividad](ut2/README.md)
   - [Tarea 1: instalar y actualizar GNU/Linux](ut2/tarea1-linux.md)
-  - [Tarea 4: instalación de aplicaciones](ut2/tarea4-apps.md)
+  - [Tarea 2: instalar Windows](ut2/tarea2-windows.md)
+  - [Tarea 3: controladores](ut2/tarea3-drivers.md)
+  - [Tarea 4: aplicaciones en GNU/Linux](ut2/tarea4-apps.md)
+  - [Tarea 5: winget en Windows](ut2/tarea5-winget.md)
 
 - UT7 - Elaboración de documentación técnica
   - [Presentación de la unidad](ut7/README.md)

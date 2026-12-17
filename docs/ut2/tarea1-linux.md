@@ -9,9 +9,9 @@
 | Nombre de la MV `SI-UT2-Linux` | `SI-UT2-LINUX` | 1 |
 | Disco dinámico de 45 GB | VDI de 45 GB sin reservar completamente | 4 |
 | 2500 MB de RAM | 2500 MB | 3 |
-| 128 MB de memoria de vídeo | 128 MB | *(pendiente)* |
+| 128 MB de memoria de vídeo | 128 MB | 10 |
 | Audio deshabilitado | Desactivado | 5 |
-| Dirección MAC refrescada | MAC nueva generada | *(pendiente)* |
+| Dirección MAC refrescada | MAC nueva generada | 11 |
 | ISO basada en Debian, Arch o Red Hat | Lubuntu 24.04 LTS (derivada de Ubuntu, familia Debian) | 1 |
 | Usuario `admin` | Usuario `admin` | 8 |
 | Instalación mínima | *Minimal Installation* | 6 |
@@ -46,9 +46,9 @@ En **Configuración** de la MV:
 
 ![Audio deshabilitado y red](../img/ut2/05-audio-red.png)
 
-<!-- CAPTURA: Configuración → Pantalla con 128 MB de memoria de vídeo
-![Memoria de vídeo a 128 MB](../img/ut2/09-video-128mb.png)
--->
+![Memoria de vídeo a 128 MB](../img/ut2/10-video-128mb.png)
+
+![Dirección MAC refrescada](../img/ut2/11-mac-refrescada.png)
 
 ### Paso 4. Instalador de Lubuntu
 
@@ -80,8 +80,14 @@ echo "Manuel Arellano Román - 1º DAM-B" > "$(xdg-user-dir DESKTOP)/manuel-arel
 ```
 
 <!-- CAPTURA: escritorio de Lubuntu con el fichero manuel-arellano.txt
-![Escritorio de Lubuntu](../img/ut2/10-escritorio.png)
+![Escritorio de Lubuntu](../img/ut2/12-escritorio.png)
 -->
+
+### Incidencia: VirtualBox detectó mal la distribución
+
+Al elegir la ISO de Lubuntu, VirtualBox propuso *Arch Linux (64-bit)* (captura 1). Como Lubuntu deriva de Ubuntu, lo corregí a **Linux / Ubuntu (64-bit)** para que VirtualBox aplique los ajustes adecuados:
+
+![Sistema operativo corregido a Ubuntu (64-bit)](../img/ut2/09-correccion-so.png)
 
 ## 1.2 Actualización en Lubuntu
 
@@ -108,7 +114,7 @@ sudo do-release-upgrade  # pasa a la siguiente versión de Lubuntu, si está dis
 Como pide la actividad, no espero a que termine: hago una captura del proceso y lo detengo con **`Ctrl + C`**.
 
 <!-- CAPTURA: proceso de actualización en la terminal antes de pulsar Ctrl + C
-![Actualización de Lubuntu en curso](../img/ut2/11-actualizacion.png)
+![Actualización de Lubuntu en curso](../img/ut2/13-actualizacion.png)
 -->
 
 > [!CAUTION]
