@@ -15,10 +15,6 @@ Todo se hace en la MV `SI-UT2-Linux` con Lubuntu 24.04, que pertenece a la famil
 sudo apt update && sudo apt full-upgrade -y
 ```
 
-<!-- CAPTURA: actualización terminada
-![Sistema actualizado](../img/ut2/t4-01-actualizar.png)
--->
-
 ## Paso 2. FileZilla desde la tienda
 
 La tienda de Lubuntu es **Discover**. Con la instalación mínima puede no venir instalada; en ese caso la instalo por comandos, junto con su módulo para Flatpak:
@@ -28,10 +24,6 @@ sudo apt install -y plasma-discover plasma-discover-backend-flatpak
 ```
 
 Después abro **Discover**, busco **FileZilla** y pulso **Instalar**.
-
-<!-- CAPTURA: FileZilla en Discover / instalado
-![FileZilla desde Discover](../img/ut2/t4-02-filezilla.png)
--->
 
 ## Paso 3. Kazam y Visual Studio Code con `apt`
 
@@ -48,10 +40,6 @@ cd ~/Descargas
 sudo apt install -y ./code_*_amd64.deb
 code --version
 ```
-
-<!-- CAPTURA: Kazam y VS Code instalados
-![Kazam y VS Code](../img/ut2/t4-03-apt.png)
--->
 
 ## Paso 4. OBS y Spotify con Flatpak
 
@@ -81,10 +69,6 @@ flatpak list --app
 flatpak run com.obsproject.Studio
 flatpak run com.spotify.Client
 ```
-
-<!-- CAPTURA: flatpak list con OBS y Spotify
-![OBS y Spotify con Flatpak](../img/ut2/t4-04-flatpak.png)
--->
 
 > [!NOTE]
 > Después de instalar Flatpak por primera vez conviene **cerrar sesión o reiniciar** para que las aplicaciones aparezcan en el menú.

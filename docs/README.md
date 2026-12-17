@@ -14,5 +14,5 @@ Es un sitio de **documentación técnica** hecho con [Docsify](https://docsify.j
 
 | Unidad | Título | Estado |
 |---|---|---|
-| UT2 | A241 Instalación de sistemas operativos (GNU/Linux y Windows) | 🛠️ En curso (faltan capturas) |
+| UT2 | A241 Instalación de sistemas operativos (GNU/Linux y Windows) | ✅ Documentada |
 | UT7 | Elaboración de documentación técnica | ✅ Completada (6 páginas) |

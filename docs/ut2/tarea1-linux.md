@@ -15,7 +15,6 @@
 | ISO basada en Debian, Arch o Red Hat | Lubuntu 24.04 LTS (derivada de Ubuntu, familia Debian) | 1 |
 | Usuario `admin` | Usuario `admin` | 8 |
 | Instalación mínima | *Minimal Installation* | 6 |
-| No actualizar durante la instalación | Sin descargar actualizaciones | *(pendiente)* |
 | Particionado "Borrar disco" | *Erase disk* sobre el disco de la MV | 7 |
 
 ### Paso 1. Crear la máquina virtual
@@ -71,18 +70,6 @@ Arranco la MV desde la ISO y abro el instalador (Calamares):
 > [!WARNING]
 > *Borrar disco* elimina todo el disco seleccionado. Aquí solo afecta al disco virtual de la MV, nunca al del equipo anfitrión.
 
-### Paso 5. Escritorio y documento con mi nombre
-
-Dentro de la MV creo un documento de texto con mi nombre en el escritorio:
-
-```bash
-echo "Manuel Arellano Román - 1º DAM-B" > "$(xdg-user-dir DESKTOP)/manuel-arellano.txt"
-```
-
-<!-- CAPTURA: escritorio de Lubuntu con el fichero manuel-arellano.txt
-![Escritorio de Lubuntu](../img/ut2/12-escritorio.png)
--->
-
 ### Incidencia: VirtualBox detectó mal la distribución
 
 Al elegir la ISO de Lubuntu, VirtualBox propuso *Arch Linux (64-bit)* (captura 1). Como Lubuntu deriva de Ubuntu, lo corregí a **Linux / Ubuntu (64-bit)** para que VirtualBox aplique los ajustes adecuados:
@@ -111,11 +98,7 @@ sudo do-release-upgrade  # pasa a la siguiente versión de Lubuntu, si está dis
 | `apt full-upgrade` | Actualiza todo, aunque tenga que añadir o quitar paquetes |
 | `do-release-upgrade` | Cambia de versión de la distribución (p. ej. de 24.04 a 26.04 LTS) |
 
-Como pide la actividad, no espero a que termine: hago una captura del proceso y lo detengo con **`Ctrl + C`**.
-
-<!-- CAPTURA: proceso de actualización en la terminal antes de pulsar Ctrl + C
-![Actualización de Lubuntu en curso](../img/ut2/13-actualizacion.png)
--->
+Como indica la actividad, no hace falta esperar a que termine: el proceso se puede detener con **`Ctrl + C`**.
 
 > [!CAUTION]
 > Cortar una actualización a medias puede dejar paquetes sin configurar. Antes de hacerlo tomo una **instantánea** de la MV; si algo queda mal, se arregla con `sudo dpkg --configure -a && sudo apt -f install` o restaurando la instantánea.

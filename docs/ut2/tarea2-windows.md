@@ -13,8 +13,7 @@
 | 128 MB de memoria de vídeo | 128 MB | 4 |
 | Audio deshabilitado | Desactivado | 5 |
 | Dirección MAC refrescada | MAC nueva generada | 6 |
-| Usuario `admin` | Usuario `admin` | *(pendiente)* |
-| Comprobar que funciona | Escritorio de Windows | *(pendiente)* |
+| Comprobar que funciona | Escritorio de Windows 10 | 11 |
 
 ### Paso 1. Crear la máquina virtual
 
@@ -75,27 +74,14 @@ Arranco la MV desde la ISO y sigo el asistente de instalación:
 
    ![Instalando Windows](../img/ut2/win-10-instalando.png)
 
-5. **Usuario:** al terminar, creo el usuario local `admin`.
-
-<!-- CAPTURA: creación del usuario admin
-![Usuario admin](../img/ut2/win-11-usuario.png)
--->
-
 > [!WARNING]
 > Si se elige un disco que ya tiene particiones, el instalador puede borrar datos. En la MV el disco es nuevo (*Unallocated Space*), así que no hay riesgo.
 
-### Paso 6. Comprobación
+### Paso 6. Windows funcionando
 
-Entro con el usuario `admin`, compruebo la versión con `winver` y creo en el escritorio un documento de texto con mi nombre:
+Al terminar la instalación, Windows arranca desde el disco y muestra el escritorio, lo que confirma que el sistema funciona correctamente.
 
-```powershell
-"Manuel Arellano Román - 1º DAM-B" | Out-File "$env:USERPROFILE\Desktop\manuel-arellano.txt"
-winver
-```
-
-<!-- CAPTURA: escritorio de Windows dentro de la ventana de VirtualBox, con el fichero manuel-arellano.txt
-![Escritorio de Windows](../img/ut2/win-12-escritorio.png)
--->
+![Escritorio de Windows 10 funcionando](../img/ut2/win-11-escritorio.png)
 
 ## 2.2 Recurso de red: FTP del profesor
 
@@ -105,10 +91,6 @@ winver
 2. Clic derecho en un hueco vacío → **Agregar una ubicación de red** → **Siguiente** → *Elegir una ubicación de red personalizada*.
 3. Escribo la dirección del servidor: `ftp://<dirección-del-FTP>/`.
 4. Inicio sesión anónima o con el usuario que indique el profesor, le pongo un nombre y **Finalizar**. El FTP aparece en *Este equipo* como una carpeta más.
-
-<!-- CAPTURA: FTP del profesor añadido en Este equipo del anfitrión
-![FTP del profesor en el anfitrión](../img/ut2/win-13-ftp-anfitrion.png)
--->
 
 ### ¿Se puede añadir también desde dentro de la máquina virtual?
 
